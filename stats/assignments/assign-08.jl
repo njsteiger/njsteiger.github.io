@@ -171,7 +171,7 @@ md"👉 Compute the annual sum of precipitation for the original data and for ea
 
 
 # ╔═╡ e67ce5dd-045c-4b6d-8138-7bccd72c1537
-md"👉 Plot a time series of each of these annual mean clusters along with the annual mean of the full/original data."
+md"👉 Plot a time series of each of these annual sum clusters along with the annual sum of the full/original data."
 
 # ╔═╡ 3748793b-671a-4d59-bfc4-e3a1eb79e8d6
 
@@ -180,7 +180,7 @@ md"👉 Plot a time series of each of these annual mean clusters along with the 
 
 
 # ╔═╡ 037dff7d-10d8-4b44-80ab-a3d36aa1fccc
-md"👉 Now calculate the Pearson correlation (function: `cor`) of each of these annual mean clusters with the annual mean of the full/original data. Based on the figure above and these correlation values, how does each cluster compare to the annual sum of precipitation? Is there one or more clusters that are most important?"
+md"👉 Now calculate the Pearson correlation (function: `cor`) of each of these annual sum clusters with the annual sum of the full/original data. Based on the figure above and these correlation values, how does each cluster compare to the annual sum of precipitation? Is there one or more clusters that are most important?"
 
 # ╔═╡ 17f90faf-3013-4e5a-b2a7-c84865282fed
 
